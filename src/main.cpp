@@ -19,21 +19,22 @@ public:
     }
     void update()
     {
-        if (IsKeyDown(KEY_LEFT))
+        if (IsKeyDown(KEY_LEFT) && position.x > 130)
         {
+
             position.x -= 3;
         }
 
-        if (IsKeyDown(KEY_RIGHT))
+        if (IsKeyDown(KEY_RIGHT) && position.x < 610)
         {
             position.x += 3;
         }
-        if (IsKeyDown(KEY_UP))
+        if (IsKeyDown(KEY_UP) && position.y>0)
         {
             position.y -= 3;
         }
 
-        if (IsKeyDown(KEY_DOWN))
+        if (IsKeyDown(KEY_DOWN) &&  position.y<(GetScreenHeight() - 150))
         {
             position.y += 3;
         }
